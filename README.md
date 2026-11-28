@@ -102,11 +102,17 @@ const dev = {
   <p align="center"><img src="https://metrics.lecoq.io/Aswhalen82?template=classic&repositories.forks=true&languages=1&languages.colors=github&languages.threshold=0%25&config.timezone=Asia%2FJakarta" /></p>
 </details>
 
-<details>
-  <summary>🐍 Contribution Graph</summary><br/>
-  <p align="center"><img src="https://github-readline-stats.vercel.app/api/pin/?username=Aswhalen82" /></p>
-  <p align="center"><img src="https://raw.githubusercontent.com/Aswhalen82/Aswhalen82/output/github-contribution-grid-snake.svg" alt="Snake animation" /></p>
-</details>
+---
+
+### 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aswhalen82/Aswhalen82/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Aswhalen82/Aswhalen82/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Aswhalen82/Aswhalen82/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
 
 ---
 
