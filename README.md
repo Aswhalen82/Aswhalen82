@@ -25,10 +25,7 @@ const dev = {
 
 ### 🧑‍💻 About Me
 
-- 🔭 Sedang bangun proyek bot & web (Telegram Bot, WhatsApp Bot, downloader tools)
-- 🌱 Belajar: JavaScript, TypeScript, Python
-- 💻 Sering ngulik: bot automation, API, deploy & self-hosting
-- ⚡ Fun fact: lebih suka bikin tool sendiri daripada nyari yang udah ada
+- Pemula
 
 ---
 
