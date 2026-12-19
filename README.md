@@ -32,12 +32,12 @@ I build WhatsApp and Telegram bots, media downloaders, and web apps. Most of my 
 
 ## Projects
 
-<a href="https://github.com/Aswhalen82/Mistral-farm"><img src="assets/dark/projects/mistral-farm.svg" width="416" alt="Mistral-farm: AI farm automation with the Mistral API." /></a>
-<a href="https://github.com/Aswhalen82/Openrouter-farm"><img src="assets/dark/projects/openrouter-farm.svg" width="416" alt="Openrouter-farm: Farm automation via OpenRouter." /></a>
-<a href="https://github.com/Aswhalen82/Bot-tele-v1"><img src="assets/dark/projects/bot-tele-v1.svg" width="416" alt="Bot-tele-v1: Telegram bot." /></a>
-<a href="https://github.com/Aswhalen82/baileys"><img src="assets/dark/projects/baileys.svg" width="416" alt="baileys: WhatsApp Web API, multi-device." /></a>
-<a href="https://github.com/Aswhalen82/Fb-down"><img src="assets/dark/projects/fb-down.svg" width="416" alt="Fb-down: Facebook video downloader." /></a>
-<a href="https://github.com/Aswhalen82/x6525b-boot"><img src="assets/dark/projects/x6525b-boot.svg" width="416" alt="x6525b-boot: Boot images for the x6525b device." /></a>
+<a href="https://github.com/Aswhalen82/Mistral-farm"><img src="assets/dark/projects/mistral-farm.svg" width="400" alt="Mistral-farm: AI farm automation with the Mistral API." /></a>
+<a href="https://github.com/Aswhalen82/Openrouter-farm"><img src="assets/dark/projects/openrouter-farm.svg" width="400" alt="Openrouter-farm: Farm automation via OpenRouter." /></a>
+<a href="https://github.com/Aswhalen82/Bot-tele-v1"><img src="assets/dark/projects/bot-tele-v1.svg" width="400" alt="Bot-tele-v1: Telegram bot." /></a>
+<a href="https://github.com/Aswhalen82/baileys"><img src="assets/dark/projects/baileys.svg" width="400" alt="baileys: WhatsApp Web API, multi-device." /></a>
+<a href="https://github.com/Aswhalen82/Fb-down"><img src="assets/dark/projects/fb-down.svg" width="400" alt="Fb-down: Facebook video downloader." /></a>
+<a href="https://github.com/Aswhalen82/x6525b-boot"><img src="assets/dark/projects/x6525b-boot.svg" width="400" alt="x6525b-boot: Boot images for the x6525b device." /></a>
 
 ## GitHub stats
 
