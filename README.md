@@ -47,39 +47,50 @@ const dev = {
 
 ### 🚀 Featured Projects
 
-<table>
+<table width="100%" cellpadding="14">
   <tr>
-    <td>
-      <b><a href="https://github.com/Aswhalen82/Mistral-farm">Mistral-farm</a></b><br/>
-      <sub>Python • AI farm automation dengan API Mistral</sub>
+    <td width="50%" align="center" valign="top">
+      <h4><a href="https://github.com/Aswhalen82/Mistral-farm">Mistral-farm</a></h4>
+      <sub>AI farm automation dengan API Mistral</sub>
+      <br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
     </td>
-    <td>
-      <b><a href="https://github.com/Aswhalen82/Openrouter-farm">Openrouter-farm</a></b><br/>
-      <sub>Python • Farm automation via OpenRouter</sub>
+    <td width="50%" align="center" valign="top">
+      <h4><a href="https://github.com/Aswhalen82/Openrouter-farm">Openrouter-farm</a></h4>
+      <sub>Farm automation via OpenRouter</sub>
+      <br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
     </td>
   </tr>
   <tr>
-    <td>
-      <b><a href="https://github.com/Aswhalen82/Bot-tele-v1">Bot-tele-v1</a></b><br/>
-      <sub>Python • Telegram bot</sub>
+    <td width="50%" align="center" valign="top">
+      <h4><a href="https://github.com/Aswhalen82/Bot-tele-v1">Bot-tele-v1</a></h4>
+      <sub>Telegram bot</sub>
+      <br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
     </td>
-    <td>
-      <b><a href="https://github.com/Aswhalen82/baileys">baileys</a></b><br/>
-      <sub>JavaScript • WhatsApp Web API multi-device</sub>
+    <td width="50%" align="center" valign="top">
+      <h4><a href="https://github.com/Aswhalen82/baileys">baileys</a></h4>
+      <sub>WhatsApp Web API multi-device</sub>
+      <br/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
     </td>
   </tr>
   <tr>
-    <td>
-      <b><a href="https://github.com/Aswhalen82/Fb-down">Fb-down</a></b><br/>
-      <sub>JavaScript • Facebook video downloader</sub>
+    <td width="50%" align="center" valign="top">
+      <h4><a href="https://github.com/Aswhalen82/Fb-down">Fb-down</a></h4>
+      <sub>Facebook video downloader</sub>
+      <br/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
     </td>
-    <td>
-      <b><a href="https://github.com/Aswhalen82/x6525b-boot">x6525b-boot</a></b><br/>
+    <td width="50%" align="center" valign="top">
+      <h4><a href="https://github.com/Aswhalen82/x6525b-boot">x6525b-boot</a></h4>
       <sub>Boot images untuk device x6525b</sub>
+      <br/>
+      <img src="https://img.shields.io/badge/Device-x6525b-F70787?style=flat-square" alt="Device x6525b"/>
     </td>
   </tr>
 </table>
-
 ---
 
 ### 📊 GitHub Stats
