@@ -41,7 +41,6 @@ I build WhatsApp and Telegram bots, media downloaders, and web apps. Most of my 
 
 ## GitHub stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=Aswhalen82&show_icons=true&border_radius=6&bg_color=0D1117&title_color=F0F6FC&text_color=F0F6FC&icon_color=9198A1&ring_color=F0F6FC&border_color=3D444D" width="395" alt="GitHub stats" />
-<img src="https://streak-stats.demolab.com/?user=Aswhalen82&border_radius=6&background=0D1117&border=3D444D&stroke=3D444D&ring=F0F6FC&fire=F0F6FC&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=F0F6FC&sideLabels=9198A1&dates=9198A1" width="419" alt="GitHub streak" />
+<img src="https://github-readme-stats.vercel.app/api?username=Aswhalen82&show_icons=true&border_radius=6&bg_color=0D1117&title_color=F0F6FC&text_color=F0F6FC&icon_color=9198A1&ring_color=F0F6FC&border_color=3D444D" width="395" alt="GitHub stats" /> <img src="https://streak-stats.demolab.com/?user=Aswhalen82&border_radius=6&background=0D1117&border=3D444D&stroke=3D444D&ring=F0F6FC&fire=F0F6FC&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=F0F6FC&sideLabels=9198A1&dates=9198A1" width="419" alt="GitHub streak" />
 
 <img src="https://raw.githubusercontent.com/Aswhalen82/Aswhalen82/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake eating the contribution graph" />
